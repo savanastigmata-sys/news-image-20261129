@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261129/savanastigmata-sys/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/savanastigmata-sys/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-One original picture that sums up Sunday 29 November 2026: **50 dated stories from 7 regions** — a broadsheet-style front page with a UTC timeline, 16 main stories with custom illustrations, a world map with numbered pins, a numbered list of 34 more stories, and a DATE CHECK box that names what is *not* from Sunday.
+One original picture that sums up Sunday 29 November 2026: **50 dated stories from 13 regions** — a broadsheet-style front page with a UTC timeline, 16 main stories with custom illustrations, a world map with numbered pins, a numbered list of 34 more stories, and a DATE CHECK box that names what is *not* from Sunday.
 
 ## The day in six headlines
 
@@ -19,7 +19,7 @@ Also inside: Ebola deaths pass 6,000 in DR Congo; Pakistan to send troops to Sau
 
 ## How it is made
 
-- `entry.png` (1024×1024, 186,618 bytes) is the finished picture, drawn with PIL in `work/render.py` — every illustration is an original drawing; there are no photos and no copied text. Summaries are paraphrased by the editors; sources are named per story.
+- `entry.png` (1024×1024, 190,732 bytes) is the finished picture, drawn with PIL in `work/render.py` — every illustration is an original drawing; there are no photos and no copied text. Summaries are paraphrased by the editors; sources are named per story.
 - `main.ts` verifies the competition gates (PNG magic, ≤1 MiB, ≤1024×1024, trailing IEND chunk) and copies `entry.png` byte-for-byte to `$MAKEFUN_OUTPUT_DIR/entry.png`. Node 22+, standard library only, no network — both grader runs produce identical bytes.
 
 ```sh
